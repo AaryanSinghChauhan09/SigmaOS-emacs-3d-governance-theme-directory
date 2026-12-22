@@ -1,10 +1,10 @@
 # SigmaOS-emacs-3d-governance-theme-directory
 
-Emacs 3D governance theme directory
+Emacs 3D governance theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Overview
 
-`SigmaOS-emacs-3d-governance-theme-directory` — Emacs 3D governance theme directory. It follows the fleet-wide
+`SigmaOS-emacs-3d-governance-theme-directory` — Emacs 3D governance theme directory — asset-registry scaffold; theme content implementation pending. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

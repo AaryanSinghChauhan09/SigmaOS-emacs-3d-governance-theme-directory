@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-governance-theme-directory Component Wiki
 
-Emacs 3D governance theme directory
+Emacs 3D governance theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
