@@ -4,7 +4,7 @@ Emacs 3D governance theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-governance-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
